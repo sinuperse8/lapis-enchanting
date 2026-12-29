@@ -8,8 +8,8 @@ version = "${mod_version}"
 displayName = "${mod_name}"
 authors = "${mod_authors}"
 description = '''
-Makes both lapis ores drop exactly one lapis lazuli and requires lapis blocks
-as the payment item in the vanilla enchanting table.
+Lapis ores drop one lapis lazuli, enchanting requires lapis blocks, and
+complete iron/diamond/netherite block rings control enchanting power.
 '''
 
 [[dependencies.${mod_id}]]
