@@ -1,21 +1,41 @@
 # Lapis Enchanting
 
-A small Minecraft Forge mod for **Minecraft 26.2 / Forge 65.1.10**.
+A small Minecraft Forge mod for **Minecraft 26.2 / Forge 65.1.0**.
 
-## Planned gameplay changes
+## Gameplay changes
 
-- Lapis lazuli ore drops exactly **1 lapis lazuli**, regardless of Fortune.
-- The enchanting table accepts **lapis blocks** as its lapis payment item instead of lapis lazuli.
-- The rest of vanilla enchanting (levels, enchantment choices, bookshelves) stays unchanged.
+- **Lapis ore:** both lapis ore and deepslate lapis ore drop exactly **1 lapis lazuli**. Fortune does not increase the amount. Silk Touch also produces the single lapis lazuli drop.
+- **Enchanting table:** the lapis payment slot accepts **lapis blocks only**. Lapis lazuli cannot be inserted.
+- The vanilla enchanting menu, enchantment choices, bookshelf rules, and XP-level costs remain unchanged. As in vanilla, the three buttons consume 1, 2, or 3 payment items respectively — here, those items are lapis blocks.
+
+To place a block in the payment slot, drag or click it into the lapis slot. (The vanilla quick-move shortcut is unchanged.)
+
+## Compatibility
+
+- Minecraft **26.2**
+- Minecraft Forge **65.1.0**
+- Java **25**
 
 ## Build
 
-Requires Java 25 and Gradle. Run:
+On Windows:
 
-```bash
-gradle build
+```powershell
+.gradlew.bat build
 ```
 
-The JAR is written to `build/libs/`. GitHub Actions builds it automatically on pushes and pull requests; download the `lapis-enchanting-forge-26.2` artifact from the Actions run.
+On Linux/macOS:
 
-> Gameplay hooks are not yet implemented in this initial project scaffold. The build workflow is configured; the mod is not ready to install until those hooks are added and the build is verified.
+```sh
+./gradlew build
+```
+
+The JAR is created in `build/libs/`.
+
+## Download the built JAR
+
+Every push and pull request runs the GitHub Actions build. Open the repository's **Actions** tab, select the latest successful **Build Lapis Enchanting** run, and download the artifact named:
+
+`lapis-enchanting-minecraft-26.2-forge-65.1.0`
+
+Extract the ZIP and put the `.jar` in your Minecraft instance's `mods` folder. Install the matching Forge 65.1.0 profile first.
