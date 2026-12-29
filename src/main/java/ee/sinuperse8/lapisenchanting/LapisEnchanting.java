@@ -32,7 +32,7 @@ public final class LapisEnchanting {
             return;
         }
 
-        int requiredBlocks = EnchantingTableBlock.BOOKSHELF_OFFSETS.size();
+        int requiredBlocks = 15;
         int ironBlocks = 0;
         int diamondBlocks = 0;
         int netheriteBlocks = 0;
@@ -61,11 +61,11 @@ public final class LapisEnchanting {
         }
 
         // Every one of the 15 vanilla bookshelf positions must use the same material.
-        if (netheriteBlocks == requiredBlocks) {
+        if (netheriteBlocks >= requiredBlocks) {
             event.setEnchantLevel(30); // Maximum vanilla enchanting-table power.
-        } else if (diamondBlocks == requiredBlocks) {
+        } else if (diamondBlocks >= requiredBlocks) {
             event.setEnchantLevel(level.getRandom().nextFloat() < 0.10F ? 3 : 2);
-        } else if (ironBlocks == requiredBlocks) {
+        } else if (ironBlocks >= requiredBlocks) {
             event.setEnchantLevel(level.getRandom().nextFloat() < 0.40F ? 2 : 1);
         } else {
             // Ordinary bookshelves and incomplete/mixed structures do not grant offers.
