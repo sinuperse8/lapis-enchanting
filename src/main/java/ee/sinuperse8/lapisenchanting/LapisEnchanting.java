@@ -1,6 +1,7 @@
 package ee.sinuperse8.lapisenchanting;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.EnchantingTableBlock;
@@ -45,7 +46,7 @@ public final class LapisEnchanting {
             );
 
             // Keep the normal one-block gap between the enchanting table and the structure.
-            if (!level.getBlockState(gapPos).isAir()) {
+            if (!level.getBlockState(gapPos).is(BlockTags.ENCHANTMENT_POWER_TRANSMITTER)) {
                 continue;
             }
 
