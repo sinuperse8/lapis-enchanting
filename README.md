@@ -12,11 +12,11 @@ A Minecraft Forge mod for **Minecraft 26.2 / Forge 65.1.x**.
 
 | Complete 15-block ring | Each offer's enchanting power |
 | --- | --- |
-| 15 iron blocks | **40% chance** of power 2; otherwise power 1 |
-| 15 diamond blocks | **90% chance** of power 2; **10% chance** of power 3 |
+| 15 iron blocks | **Guaranteed power 15** |
+| 15 diamond blocks | **90% chance** of power 20; **10% chance** of power 30 |
 | 15 netherite blocks | **Guaranteed power 30**, the maximum vanilla enchanting-table power |
 
-The iron and diamond chances are rolled independently for each of the three offer slots. Mixed materials, incomplete rings, regular bookshelves, or blocked gaps do not activate a tier.
+The diamond 10% upgrade roll is made independently for each offer slot. Mixed materials, incomplete rings, regular bookshelves, or blocked gaps do not activate a tier.
 
 **Note about “max”:** netherite guarantees the table's maximum vanilla power value (30). Minecraft still chooses compatible enchantments and their levels using its normal random enchanting algorithm; this does not force every possible enchantment on an item to its absolute maximum level.
 
