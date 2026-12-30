@@ -10,15 +10,15 @@ A Minecraft Forge mod for **Minecraft 26.2 / Forge 65.1.x**.
 
 ### Resource-block tiers
 
-| Complete 15-block ring | Each offer's enchanting power |
-| --- | --- |
-| 15 iron blocks | **Guaranteed power 15** |
-| 15 diamond blocks | **90% chance** of power 20; **10% chance** of power 30 |
-| 15 netherite blocks | **Guaranteed power 30**, the maximum vanilla enchanting-table power |
+| Complete 15-block ring | Enchanting power | Actual enchantments applied |
+| --- | ---: | --- |
+| 15 iron blocks | **15** | Enchantments selected by Minecraft are set to **level I** |
+| 15 diamond blocks | **20** | Enchantments selected by Minecraft are set to **level II**, with a **10% chance** for level III (capped by each enchantment's own maximum) |
+| 15 netherite blocks | **30** | Compatible normal enchanting-table enchantments for the item are added at their **maximum level** |
 
-The diamond 10% upgrade roll is made independently for each offer slot. Mixed materials, incomplete rings, regular bookshelves, or blocked gaps do not activate a tier.
+Enchanting power is used to generate the offers. It is separate from the player's XP-level price displayed by the table. The diamond 10% level-III roll is made once per completed enchanting action. Snow, carpet, grass, and other blocks inside the ring do not affect the ring check.
 
-**Note about “max”:** netherite guarantees the table's maximum vanilla power value (30). Minecraft still chooses compatible enchantments and their levels using its normal random enchanting algorithm; this does not force every possible enchantment on an item to its absolute maximum level.
+For netherite, mutually exclusive enchantments cannot all be placed together (for example, Fortune and Silk Touch). The mod keeps Minecraft's selected enchantments, raises them to maximum, then adds other compatible enchantments from the normal enchanting-table pool at maximum level.
 
 The block tiers use Forge's `EnchantmentLevelSetEvent`; the lapis payment rule uses the `forge:enchanting_fuels` item tag. The ore drops use normal Minecraft 26.2 loot-table resources.
 
