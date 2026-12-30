@@ -63,11 +63,14 @@ public final class LapisEnchanting {
         // Do not inspect or require clearing the inner gap: snow layers,
         // carpet, grass, and other harmless decoration there are ignored.
         if (netheriteBlocks == 15) {
+            // Netherite provides the maximum vanilla enchanting-table power.
             event.setEnchantLevel(30);
         } else if (diamondBlocks == 15) {
-            event.setEnchantLevel(level.getRandom().nextFloat() < 0.10F ? 3 : 2);
+            // Usually power 20; a 10% roll upgrades this offer to power 30.
+            event.setEnchantLevel(level.getRandom().nextFloat() < 0.10F ? 30 : 20);
         } else if (ironBlocks == 15) {
-            event.setEnchantLevel(level.getRandom().nextFloat() < 0.40F ? 2 : 1);
+            // Iron provides a steady mid-tier enchanting power.
+            event.setEnchantLevel(15);
         } else {
             event.setEnchantLevel(0);
         }
